@@ -4,7 +4,10 @@ from selenium.webdriver.common.by import By
 class MainPageLocators:
     """Локаторы главной страницы"""
 
-    ORDER_BUTTON = (By.XPATH, '//div[contains(@class, "Home_FinishButton")]/button[contains(text(), "Заказать")]')  # Кнопка "Заказать" по середине главной страницы
+    YANDEX_LOGO = (By.CSS_SELECTOR, 'img[alt="Yandex"]')
+    SCOOTER_LOGO = (By.CSS_SELECTOR, 'img[alt="Scooter"]')
+    TOP_ORDER_BUTTON = (By.XPATH, '//div[contains(@class, "Header_Nav")]/button[contains(text(), "Заказать")]')  # Кнопка "Заказать" в правом верхнем углу главной страницы
+    MIDDLE_ORDER_BUTTON = (By.XPATH, '//div[contains(@class, "Home_FinishButton")]/button[contains(text(), "Заказать")]')  # Кнопка "Заказать" по середине главной страницы
 
 
 class FaqLocators:
